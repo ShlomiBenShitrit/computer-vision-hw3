@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.vscode/
+.idea/
+# Datasets and weights are downloaded by the notebooks
+data/
+results/
+pretrained_model/
+icv83551/exp/
+icv83551/datasets/coco_captioning/
+*.npz
+*.h5
+*.pt
+*.pth
+*.zip
+*.tar.gz
+dino_res.mp4

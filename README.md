@@ -12,7 +12,7 @@ Introduction to Computer Vision (83551), Bar-Ilan University.
 
 ## Results
 - Q1, captioning model overfitted on 50 captions: final loss of 0.021. Vision Transformer trained on CIFAR-10 for 2 epochs:
-  0.498 test accuracy.
+  0.497 test accuracy.
 - Q2, linear classifier on the frozen SimCLR encoder, trained on 10% of the CIFAR-10 labels: 84.88% test accuracy, compared
   to 20.98% without pretraining. In the `Classifier` class, the features are standardized (batch norm without learnable
   parameters) before the linear layer. With the original linear layer alone the accuracy was 82.36%.

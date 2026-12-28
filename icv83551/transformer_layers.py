@@ -167,7 +167,7 @@ class MultiHeadAttention(nn.Module):
         v = self.value(value).view(N, T, H, D).transpose(1, 2)
 
         # Scaled dot-product scores, of shape (N, H, S, T).
-        scores = torch.matmul(q, k.transpose(2, 3)) / math.sqrt(D)
+        scores = torch.matmul(q / math.sqrt(D), k.transpose(2, 3))
         if attn_mask is not None:
             # A hugely negative score becomes a zero attention weight after softmax.
             scores = scores.masked_fill(attn_mask == 0, torch.finfo(scores.dtype).min)
